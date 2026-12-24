@@ -1,1 +1,1 @@
-{"run":"50669022912","url":"","port":"","health":"","restarts":0,"up":21011,"ts":1797815553,"status":"stopped","err":"telegram.error.NetworkError: Bad Gateway","next":"lainuz221/assets-605aa4c5","next_ts":1797815258}
+{"run":"51505360909","url":"","port":"","health":"","restarts":0,"up":79,"ts":1798084959,"status":"running","err":"Traceback (most recent call last):","next":"","next_ts":0}
