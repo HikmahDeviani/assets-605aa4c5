@@ -1,1 +1,1 @@
-{"run":"51505360909","url":"","port":"","health":"","restarts":0,"up":20717,"ts":1798105597,"status":"running","err":"Traceback (most recent call last):","next":"tokhongbiet/assets-605aa4c5","next_ts":1798105597}
+{"run":"51505360909","url":"","port":"","health":"","restarts":0,"up":21012,"ts":1798105892,"status":"stopped","err":"Traceback (most recent call last):","next":"tokhongbiet/assets-605aa4c5","next_ts":1798105597}
